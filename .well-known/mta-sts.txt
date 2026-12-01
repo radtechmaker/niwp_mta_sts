@@ -1,4 +1,4 @@
 version: STSv1
 mode: testing
-mx: neuroimagingwp-com.mail.protection.outlook.com
+mx:	niwp-net.mail.protection.outlook.com
 max_age: 86400
